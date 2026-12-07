@@ -1,4 +1,4 @@
-# Online Store App
+# One & One – E-commerce Store App
 
 A mobile application built with Flutter.
 
